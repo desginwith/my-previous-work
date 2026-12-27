@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohammad Nadeem — WooCommerce Developer</title>
+<meta name="description" content="Custom WooCommerce plugins: live pricing auto-calculation, category discount manager, jewellery wastage tab. AI-assisted, engineer-reviewed. 40+ projects for clients in India and worldwide.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'">
+<style>
+:root{--s:#00F0FF;--g:#FF2BD6;--n:#8B5CFF;--bg:#07090f;--c:#0e121c;--t:#e9edf5;--m:#8b94a8;--r:18px;--tri:linear-gradient(90deg,#00F0FF,#8B5CFF 50%,#FF2BD6)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--t);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.w{width:min(1120px,92%);margin:0 auto}
+section{padding:96px 0}
+.tri{height:4px;background:var(--tri);box-shadow:0 0 14px rgba(0,240,255,.6),0 0 26px rgba(255,43,214,.35)}
+.gt{background:linear-gradient(90deg,var(--s),#8B5CFF 50%,var(--g));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4vw,44px);margin-bottom:14px}
+.eye{color:var(--s);font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;display:block;margin-bottom:12px}
+.sub{color:var(--m);max-width:660px;margin-bottom:44px}
+nav{position:sticky;top:0;z-index:50;background:rgba(7,9,15,.85);backdrop-filter:blur(12px);border-bottom:1px solid #1b2234}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-weight:800;letter-spacing:-.02em}.logo b{color:var(--s)}
+.logo{display:flex;align-items:center;gap:10px}
+.lg{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--tri);color:#111;font:800 14px/1 ui-monospace,Consolas,monospace}
+.ln{display:flex;flex-direction:column;line-height:1.15;font-size:17px}
+.ln small{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--m)}
+.nl{display:flex;gap:26px;font-size:14px;color:var(--m)}
+.nl a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid #2a3350;transition:.25s}
+.btn.p{background:linear-gradient(90deg,var(--s),#7CFFC4);color:#05060d;border:0}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,240,255,.55)}
+.btn:hover{border-color:var(--g)}
+#mb{display:none;background:0;border:1px solid #2a3350;color:#fff;border-radius:10px;width:42px;height:42px;font-size:20px;cursor:pointer}
+.hero{padding:110px 0 80px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;filter:blur(120px);opacity:.28;z-index:-1}
+.hero:before{background:var(--s);top:-180px;left:-120px}
+.hero:after{background:var(--g);bottom:-220px;right:-120px}
+.hero h1{font-size:clamp(38px,7vw,78px);max-width:900px;margin-bottom:22px}
+.hero p{color:var(--m);font-size:18px;max-width:660px;margin-bottom:34px}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:40px}
+.chip{padding:6px 14px;border:1px solid #232c44;border-radius:999px;color:var(--m);font-size:13px;background:#0b0f19}
+.chip.ai{border-color:var(--s);color:var(--s)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+.st{background:var(--c);border:1px solid #1b2234;border-radius:var(--r);padding:22px}
+.st b{display:block;font-size:30px;color:#fff}
+.st span{color:var(--m);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--c);border:1px solid #1b2234;border-radius:var(--r);padding:30px;position:relative;overflow:hidden;transition:.3s}
+.card:before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:var(--tri);opacity:0;transition:.3s}
+.card:hover{transform:translateY(-4px);border-color:#2a3350}
+.card:hover:before{opacity:1}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--g);background:rgba(255,43,214,.13);padding:4px 10px;border-radius:6px;margin-bottom:14px}
+.tag.o{color:var(--s);background:rgba(0,240,255,.12)}
+.card h3{font-size:22px;margin-bottom:10px}
+.card p{color:var(--m);font-size:15px}
+.cs dl{margin-top:18px;display:grid;gap:12px}
+.cs dt{font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--s);text-transform:uppercase}
+.cs dd{color:#c3cadb;font-size:14.5px}
+.st2{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.st2 span{font-size:12px;color:var(--m);border:1px solid #232c44;border-radius:6px;padding:3px 9px}
+.lk{display:inline-flex;gap:6px;margin-top:20px;color:var(--s);font-weight:600;font-size:14px}
+.lk:hover{gap:10px}
+.wide{grid-column:1/-1}
+.sk{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.sk h3{font-size:16px;margin-bottom:4px;color:#fff}
+.hw .card h3{font-size:18px}
+.hw .n{display:block;font:800 13px ui-monospace,Consolas,monospace;color:var(--g);margin-bottom:10px}
+.cl{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin-top:6px}
+.cl a{display:block;padding:12px 14px;background:#0b0f19;border:1px solid #1b2234;border-radius:12px;font-size:14px;color:#c3cadb;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:.2s}
+.cl a:hover{border-color:var(--s);color:#fff;transform:translateY(-2px)}
+.gh{margin:34px 0 10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--g)}
+.ct{text-align:center;background:var(--c);border:1px solid #1b2234;border-radius:28px;padding:64px 24px;position:relative;overflow:hidden}
+.ct:before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--tri)}
+.ct p{color:var(--m);max-width:520px;margin:0 auto 28px}
+.ph{display:block;font-size:clamp(22px,4vw,32px);font-weight:700;margin:0 0 24px}
+footer{padding:32px 0;text-align:center;color:var(--m);font-size:13px;border-top:1px solid #151b2b}
+.chk{position:absolute;right:6%;top:90px;width:120px;height:120px;border:2px solid var(--n);border-radius:50%;opacity:.35;animation:sp 40s linear infinite;z-index:-1;background:repeating-conic-gradient(var(--n) 0 1deg,transparent 1deg 15deg)}
+@keyframes sp{to{transform:rotate(360deg)}}
+.rv{opacity:0;transform:translateY(22px);transition:.7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:900px){.grid,.sk,.g3{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}section{padding:70px 0}.chk{display:none}}
+@media(max-width:720px){#mb{display:block}.nl{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;background:#0b0f19;padding:18px 6%;gap:16px;border-bottom:1px solid #1b2234}.nl.on{display:flex}.hero{padding:70px 0 50px}.cl{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="tri"></div>
+<nav><div class="w">
+ <a href="#top" class="logo"><span class="lg">&lt;/&gt;</span><span class="ln"><b>Mohammad</b> Nadeem<small>WooCommerce Developer</small></span></a>
+ <div class="nl" id="nl"><a href="#work">Plugins</a><a href="#sites">Live Sites</a><a href="#clients">Client Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+ <button id="mb" aria-label="Menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<header class="hero" id="top"><div class="chk"></div><div class="w">
+ <span class="eye">WooCommerce · WordPress · Custom Plugins</span>
+ <h1>I build <span class="gt">websites &amp; stores</span> that price, scale and sell.</h1>
+ <p>I build custom WooCommerce plugins and stores: live-rate pricing engines, category discount managers, jewellery wastage tools and 2,000+ product catalogs. 40+ projects delivered for clients in India and abroad.</p>
+ <div class="row"><a href="#work" class="btn p">View My Plugins →</a><a href="tel:+918421550545" class="btn">📞 8421550545</a></div>
+ <div class="chips"><span class="chip ai">AI-Assisted Development</span><span class="chip">WooCommerce</span><span class="chip">PHP</span><span class="chip">WordPress</span><span class="chip">JavaScript</span><span class="chip">Elementor</span><span class="chip">Action Scheduler</span></div>
+ <div class="stats">
+  <div class="st"><b>40+</b><span>projects delivered</span></div>
+  <div class="st"><b>2,000+</b><span>products in one store</span></div>
+  <div class="st"><b>3</b><span>custom WooCommerce plugins built</span></div>
+  <div class="st"><b>Mobile-first</b><span>every build tested at 390px</span></div>
+ </div>
+</div></header>
+
+<section id="work"><div class="w">
+ <span class="eye rv">Custom Plugins I Built</span>
+ <h2 class="rv">Engineering that <span class="gt">runs the store for you</span></h2>
+ <p class="sub rv">Each plugin removes a manual job. Clients manage everything from the WordPress dashboard, with no developer needed.</p>
+ <div class="grid">
+
+  <article class="card cs rv"><span class="tag o">Plugin 01</span>
+   <h3>Live Pricing Auto-Calculation</h3>
+   <p>Jewellery prices calculated automatically from live gold, silver and diamond rates.</p>
+   <dl>
+    <dt>Problem</dt><dd>Prices lived in Excel (weight × rate, diamond carat × rate, making charges, tax). Updating hundreds of variations by hand was slow and error-prone.</dd>
+    <dt>Solution</dt><dd>The same formula runs inside WooCommerce. Regular and sale prices are stored per variation, and repricing runs in background batches so the admin never hangs.</dd>
+    <dt>Result</dt><dd>Site prices match the Excel master to the paisa. Change a rate once and the whole catalog updates by itself.</dd>
+   </dl>
+   <div class="st2"><span>PHP</span><span>WooCommerce</span><span>Background jobs</span><span>Per-variation pricing</span></div>
+  </article>
+
+  <article class="card cs rv"><span class="tag">Plugin 02</span>
+   <h3>Category Discount Manager</h3>
+   <p>One discount for a whole category: gold, silver, diamond or any category you pick.</p>
+   <dl>
+    <dt>Problem</dt><dd>Running a sale meant editing every product one by one, and undoing it afterwards.</dd>
+    <dt>Solution</dt><dd>The client selects any category, sets a %, and it applies to every product in it. The rule can be edited or deleted anytime; deleting it restores normal prices. A product's own discount still overrides it.</dd>
+    <dt>Result</dt><dd>Sales go live in minutes and the client manages them alone. Admin actions are protected with nonces and capability checks.</dd>
+   </dl>
+   <div class="st2"><span>Category rules</span><span>Add / Edit / Delete</span><span>Secure admin</span><span>Auto repricing</span></div>
+  </article>
+
+  <article class="card cs rv wide"><span class="tag o">Plugin 03</span>
+   <h3>Jewellery Wastage Tab</h3>
+   <p>A custom tab inside the product edit page's Product Data panel, built for jewellery wastage.</p>
+   <dl>
+    <dt>Problem</dt><dd>Wastage (making loss) changes the price of each piece, and it was tracked outside the store.</dd>
+    <dt>Solution</dt><dd>A "Jewellery Wastage" tab sits beside Inventory and Shipping in Product Data. Wastage entered there feeds directly into the price calculation.</dd>
+    <dt>Result</dt><dd>Everything for one product (weights, wastage, discount) is edited in one place, and the price follows automatically.</dd>
+   </dl>
+   <div class="st2"><span>Product Data tab</span><span>Custom fields</span><span>Feeds pricing engine</span></div>
+  </article>
+
+ </div>
+
+ <span class="eye rv" style="margin-top:70px">More Case Studies</span>
+ <div class="grid" style="margin-top:20px">
+  <article class="card cs rv"><span class="tag">Configurator</span>
+   <h3>Diamond Customizer</h3>
+   <p>Customers choose the stone and setting, and the price updates as they go.</p>
+   <!-- EDIT: replace with your real details -->
+   <dl><dt>Approach</dt><dd>Option-driven builder that recalculates the total in the browser, with the server re-validating the price at checkout.</dd></dl>
+   <div class="st2"><span>JavaScript</span><span>WooCommerce</span><span>Server-side validation</span></div>
+  </article>
+  <article class="card cs rv"><span class="tag o">Scale</span>
+   <h3>2,000-Product Store</h3>
+   <p>A large jewellery catalog that stays fast and manageable.</p>
+   <!-- EDIT: replace with your real details -->
+   <dl><dt>Approach</dt><dd>Bulk import from structured sheets, automatic variation generation, lean templates, caching and image optimisation.</dd></dl>
+   <div class="st2"><span>Bulk import</span><span>Variations</span><span>Caching</span></div>
+  </article>
+ </div>
+</div></section>
+
+<section id="sites" style="background:#090c14"><div class="w">
+ <span class="eye rv">Live WooCommerce Sites</span>
+ <h2 class="rv">Stores you can <span class="gt">visit today</span></h2>
+ <p class="sub rv">Production commerce, not mockups.</p>
+ <div class="grid">
+  <article class="card rv"><span class="tag o">Live · Jewellery</span>
+   <h3>Orahstar Jewels</h3>
+   <p>Diamond and gold jewellery store for the UAE: Tabby pay-in-4, certified diamonds (IGI / HRD / SGL), delivery rules per emirate, exchange and buyback policy.</p>
+   <div class="st2"><span>WooCommerce</span><span>Elementor</span><span>Tabby</span></div>
+   <a class="lk" href="https://orahstarjewels.com" target="_blank" rel="noopener noreferrer">orahstarjewels.com →</a>
+  </article>
+  <article class="card rv"><span class="tag">WooCommerce Reference</span>
+   <h3>Carat Diamonds</h3>
+   <p>Premium diamond e-commerce, listed here as a WooCommerce reference for the diamond-store experience.</p>
+   <div class="st2"><span>WooCommerce</span><span>Diamonds</span><span>E-commerce</span></div>
+   <a class="lk" href="https://www.caratdiamonds.com/" target="_blank" rel="noopener noreferrer">caratdiamonds.com →</a>
+  </article>
+ </div>
+</div></section>
+
+<section id="clients"><div class="w">
+ <span class="eye rv">Client Work</span>
+ <h2 class="rv">40+ projects, <span class="gt">a few of them</span></h2>
+ <p class="sub rv">Responsive websites built for clinics, practices and businesses.</p>
+ <div class="gh">Healthcare · Dermatology · Aesthetics</div>
+ <div class="cl" id="cl1"></div>
+ <div class="gh">Corporate &amp; Other</div>
+ <div class="cl" id="cl2"></div>
+</div></section>
+
+<section id="how" class="hw" style="background:#090c14"><div class="w">
+ <span class="eye rv">How I Build</span>
+ <h2 class="rv">AI-assisted, <span class="gt">engineer-reviewed</span></h2>
+ <p class="sub rv">I use AI as a development accelerator. It speeds up the work; the architecture, security and testing decisions stay with me.</p>
+ <div class="grid g3">
+  <div class="card rv"><span class="n">01</span><h3>Plan first</h3><p>I define the requirement, data flow and edge cases before any code is written, so AI works from a clear spec.</p></div>
+  <div class="card rv"><span class="n">02</span><h3>Review &amp; secure</h3><p>Every line is read and checked: input sanitising, nonces, capability checks and escaping before it goes near a live store.</p></div>
+  <div class="card rv"><span class="n">03</span><h3>Test &amp; verify</h3><p>Prices are checked against the client's own Excel sheet, and screens are tested on real mobile widths before delivery.</p></div>
+ </div>
+</div></section>
+
+<section id="experience" class="hw"><div class="w">
+ <span class="eye rv">Experience</span>
+ <h2 class="rv">Where I've <span class="gt">worked</span></h2>
+ <p class="sub rv">Agency and in-house roles alongside freelance work for clients in India, the UAE and the USA.</p>
+ <div class="grid g3">
+  <div class="card rv"><span class="n">CURRENT</span><h3>The ThinkerSteps</h3><p>WordPress &amp; WooCommerce Developer. Jewellery stores for India and the UAE, including Orahstar Jewels, a live gold / silver / diamond pricing engine and custom WooCommerce plugins.</p><div class="st2"><span>WooCommerce</span><span>Custom plugins</span><span>Tabby</span></div></div>
+  <div class="card rv"><span class="n">PREVIOUS</span><h3>Vovelweb</h3><p>WordPress Developer. Responsive websites with Elementor Pro, WPBakery, Divi and ACF, Figma-to-WordPress builds, bug fixing and speed optimisation.</p><div class="st2"><span>WordPress</span><span>Elementor</span><span>Figma</span></div></div>
+  <div class="card rv"><span class="n">PREVIOUS</span><h3>ASDRC</h3><p>WordPress Developer. Website development and maintenance, content and layout updates, plugin and theme updates, backups and security hardening.</p><div class="st2"><span>WordPress</span><span>Maintenance</span><span>Security</span></div></div>
+ </div>
+</div></section>
+
+<section id="skills" style="background:#090c14"><div class="w">
+ <span class="eye rv">Toolbox</span>
+ <h2 class="rv">What I <span class="gt">work with</span></h2>
+ <div class="sk" style="margin-top:36px">
+  <div class="card rv"><h3>Backend</h3><div class="st2"><span>PHP</span><span>WordPress hooks</span><span>WooCommerce</span><span>Action Scheduler</span></div></div>
+  <div class="card rv"><h3>Frontend</h3><div class="st2"><span>JavaScript</span><span>HTML / CSS</span><span>Responsive UI</span><span>Elementor</span></div></div>
+  <div class="card rv"><h3>Practices</h3><div class="st2"><span>AI-assisted workflow</span><span>Nonces &amp; capability checks</span><span>Input sanitising</span><span>Performance</span><span>Plan → build → verify</span></div></div>
+ </div>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="w">
+ <div class="ct rv">
+  <span class="eye">Let's work together</span>
+  <h2>Need a store that <span class="gt">thinks for itself?</span></h2>
+  <p>Custom pricing, discount tools, product-data plugins, large catalogs or business websites. Tell me what you need.</p>
+  <a class="ph" href="tel:+918421550545">📞 +91 84215 50545</a>
+  <div class="row" style="justify-content:center">
+   <a class="btn p" href="tel:+918421550545">Call Now</a>
+   <a class="btn" href="https://wa.me/918421550545" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+   <a class="btn" id="em" href="#">✉ Email Me</a>
+   <a class="btn" href="https://github.com/bharatwebdesign" target="_blank" rel="noopener noreferrer">GitHub</a>
+  </div>
+ </div>
+</div></section>
+
+<footer><div class="tri" style="margin-bottom:24px"></div><div class="w">© <span id="y"></span> Mohammad Nadeem · WooCommerce Developer · India 🇮🇳</div></footer>
+
+<script>
+(function(){
+var H=[["Derm Group AR","https://dermgroupar.com/"],["Burnett Plastic Surgery","https://www.burnettplasticsurgery.com/"],["Dr. Happe","https://drhappe.com"],["Cross Plastic Surgery","https://crossplasticsurgery.com/"],["Radiance Skin Therapy","https://radianceskintherapy.com/"],["Hudson Dermatology","https://hudsondermatology.com/"],["Buinewicz Plastic Surgery","https://www.buinewiczplasticsurgery.com/"],["The Well Newtown","https://thewellnewtown.com/"],["Buckingham Psychiatry","https://www.buckinghampsychiatry.com/"],["Parkins Plastic Surgery","https://www.parkinsplasticsurgery.com/"],["Derm Office Dallas","https://www.dermofficedallas.com/"],["Dr. Spiers","https://www.drspiers.com/"],["Waldorf Center","https://waldorfcenter.com/"],["Sood Center","https://www.soodcenter.com/"],["Cirillo Institute","https://www.cirilloinstitute.com/"],["Gidon Aesthetics","https://www.gidonaesthetics.com/"],["Peer Group NJ","https://www.peergroupnj.com/"],["SJ Skincare","https://www.sjskincare.com/"],["Skincare and Laser","https://www.skincareandlaser.com/"],["CSIPD","https://csipd.com/"],["Dr. Darm","https://drdarm.com/"],["Dr. Chapin","https://drchapin.com"],["Maxwell Aesthetics","https://maxwellaesthetics.com/"]];
+var O=[["Dynalec Controls","https://dynaleccontrols.com/"],["Law Office (design preview)","https://preview.wpelemento.com/law-office/"]];
+function fill(id,a){var b=document.getElementById(id),f=document.createDocumentFragment();a.forEach(function(x){var l=document.createElement("a");l.href=x[1];l.target="_blank";l.rel="noopener noreferrer";l.textContent=x[0]+" ↗";f.appendChild(l)});b.appendChild(f)}
+fill("cl1",H);fill("cl2",O);
+
+/* EMAIL: domain yahan badlo (bots se bachane ke liye 2 hisson me) */
+var u="nadeemrashidi",d="DOMAIN.com";
+var em=document.getElementById("em");em.href="mailto:"+u+"@"+d;em.title=u+"@"+d;
+
+var mb=document.getElementById("mb"),nl=document.getElementById("nl");
+mb.onclick=function(){var o=nl.classList.toggle("on");mb.setAttribute("aria-expanded",o)};
+nl.addEventListener("click",function(e){if(e.target.tagName==="A"){nl.classList.remove("on");mb.setAttribute("aria-expanded","false")}});
+document.getElementById("y").textContent=new Date().getFullYear();
+var r=document.querySelectorAll(".rv");
+if("IntersectionObserver"in window){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12});r.forEach(function(el){io.observe(el)})}
+else r.forEach(function(el){el.classList.add("in")});
+})();
+</script>
+</body>
+</html>
